@@ -57,6 +57,17 @@ An AI agent that solves programming tasks by running code in an isolated environ
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+**[Robust estimation of extreme events](https://github.com/aymenblk04/robust-gpd-estimation)**
+
+Estimating the size of rare events when some observations are wrong. With 5% of outliers, the bias of the median-based estimator is 0.07 to 0.20, against 0.90 to 1.17 for maximum likelihood. Research internship, Université de Poitiers.
+
+`Extreme value theory` `Robust statistics` `Python`
+
+</td>
+</tr>
 </table>
 
 *Built with the help of an AI coding assistant. I ran the experiments, analysed the results and extended the projects myself.*
@@ -71,5 +82,5 @@ An AI agent that solves programming tasks by running code in an isolated environ
 
 ## Research
 
-- **Robust estimation of the Generalized Pareto Distribution**: research internship, Univ. of Poitiers, 2026
+- **[Robust estimation of the Generalized Pareto Distribution](https://github.com/aymenblk04/robust-gpd-estimation)**: research internship, Univ. of Poitiers, 2026
 - **Approximation and risk bounds for recurrent neural networks**: seminar, ENSAI, ongoing
