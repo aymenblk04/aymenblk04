@@ -13,6 +13,17 @@ from the mathematics behind the models to building and evaluating them.
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+**[Averaged stochastic gradient descent](https://github.com/aymenblk04/averaged-sgd)** · [live demo](https://aymenblk04.github.io/averaged-sgd/)
+
+An interactive demo of a theorem by Francis Bach: an algorithm that reads each observation once learns at a fast rate without knowing how curved the problem is. With simulations that test the theorem and show how much the step size matters.
+
+`Optimisation` `Statistical learning` `Python` `JavaScript`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **[EpiChron](https://github.com/akhdjoudi/epichron)** · [live site](https://epichron.vercel.app)
