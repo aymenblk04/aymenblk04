@@ -1,4 +1,4 @@
-<img src="assets/banner-clean.svg" width="100%" alt="Aymen Belkebir Mekki. Machine learning, deep learning, agentic AI.">
+<img src="assets/banner-lines.svg" width="100%" alt="Aymen Belkebir Mekki. Machine learning, deep learning, agentic AI.">
 
 I am a final-year **Statistics Engineering** student at [ENSAI](https://ensai.fr) (Advanced Machine Learning track),
 with a double degree in **Fundamental Mathematics** (Master 2) at Université de Rennes.
