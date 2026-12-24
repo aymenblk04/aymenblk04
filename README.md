@@ -1,11 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Aymen Belkebir Mekki: machine learning, deep learning, agentic AI, statistics and mathematics">
+  <img src="assets/banner-light.svg" width="100%" alt="Aymen Belkebir Mekki: machine learning, deep learning, agentic AI">
 </picture>
-
-<div align="center"><sub>1,392 draws of Gaussian noise, moved onto my name by <a href="assets/make_banner.py">optimal transport</a>. In orange, the 5% most extreme draws.</sub></div>
-
-<br>
 
 I am a final-year **Statistics Engineering** student at [ENSAI](https://ensai.fr) (Advanced Machine Learning track),
 with a double degree in **Fundamental Mathematics** (Master 2) at Université de Rennes.
