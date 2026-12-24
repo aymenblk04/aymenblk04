@@ -53,13 +53,22 @@ An AI agent that solves programming tasks by running code in an isolated environ
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 **[Robust estimation of extreme events](https://github.com/aymenblk04/robust-gpd-estimation)**
 
 Estimating the size of rare events when some observations are wrong. With 5% of outliers, the bias of the median-based estimator is 0.07 to 0.20, against 0.90 to 1.17 for maximum likelihood. Research internship, Université de Poitiers.
 
 `Extreme value theory` `Robust statistics` `Python`
+
+</td>
+<td width="50%" valign="top">
+
+**[Universality of reservoir computers](https://github.com/aymenblk04/reservoir-universality)**
+
+When does a recurrent network drawn at random, with only its output layer trained, learn a time series? A report with full proofs, and simulations showing where the theory does not carry over to random networks. Seminar, ENSAI.
+
+`Time series` `Approximation theory` `Python`
 
 </td>
 </tr>
@@ -78,4 +87,4 @@ Estimating the size of rare events when some observations are wrong. With 5% of 
 ## Research
 
 - **[Robust estimation of the Generalized Pareto Distribution](https://github.com/aymenblk04/robust-gpd-estimation)**: research internship, Univ. of Poitiers, 2026
-- **Approximation and risk bounds for recurrent neural networks**: seminar, ENSAI, ongoing
+- **[Approximation and risk bounds for recurrent neural networks](https://github.com/aymenblk04/reservoir-universality)**: seminar, ENSAI, ongoing
