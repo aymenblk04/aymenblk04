@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Aymen Belkebir Mekki: machine learning, deep learning, agentic AI">
-</picture>
+<img src="assets/banner.svg" width="100%" alt="Aymen Belkebir Mekki. Statistics Engineering, ENSAI, and Mathematics, Université de Rennes. Seeking an internship in machine learning, deep learning or agentic AI.">
 
 I am a final-year **Statistics Engineering** student at [ENSAI](https://ensai.fr) (Advanced Machine Learning track),
 with a double degree in **Fundamental Mathematics** (Master 2) at Université de Rennes.
