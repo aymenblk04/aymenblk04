@@ -7,7 +7,7 @@ from the mathematics behind the models to building and evaluating them.
 
 **Looking for:** an internship in machine learning, deep learning or agentic AI.
 
-**[Portfolio](https://aymenblk04.github.io/)** · [LinkedIn](https://www.linkedin.com/in/aymen-belkebir-mekki-25985b386) · [aymenbelkebirmekki04@gmail.com](mailto:aymenbelkebirmekki04@gmail.com)
+**[Portfolio](https://aymenblk04.github.io/)** · [LinkedIn](https://www.linkedin.com/in/aymen-belkebir-mekki-25985b386) · [aymen.belkebir-mekki@eleve.ensai.fr](mailto:aymen.belkebir-mekki@eleve.ensai.fr)
 
 ## Projects
 
