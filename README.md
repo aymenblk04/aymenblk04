@@ -75,7 +75,7 @@ Estimating the size of rare events when some observations are wrong. With 5% of 
 </td>
 <td width="50%" valign="top">
 
-**[Universality of reservoir computers](https://github.com/aymenblk04/reservoir-universality)**
+**[Universality of reservoir computers](https://github.com/aymenblk04/reservoir-universality)** · [live site](https://aymenblk04.github.io/reservoir-universality/)
 
 When does a recurrent network drawn at random, with only its output layer trained, learn a time series? A report with full proofs, and simulations showing where the theory does not carry over to random networks. Seminar, ENSAI.
 
